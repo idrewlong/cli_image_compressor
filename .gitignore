@@ -1,0 +1,8 @@
+node_modules/
+compressed/
+*.log
+.DS_Store
+.env
+*.webp
+test/
+examples/
